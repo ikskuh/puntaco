@@ -1,4 +1,4 @@
-# 🌮 Putaco 🌮 - The *Pu*nch *Ta*pe *Co*mputer, an 8 bit CPU
+# 🌮 Puntaco 🌮 - The *Pun*ch *Ta*pe *Co*mputer, an 8 bit CPU
 
 ## Overview
 
@@ -24,7 +24,7 @@
 
 ## Encoding
 
-Putaco uses an 8-bit instruction bus encoding, which alternates between instruction and operand,
+Puntaco uses an 8-bit instruction bus encoding, which alternates between instruction and operand,
 and allows arbitrary label codes interleaved.
 
 ### Instruction Encoding
@@ -104,7 +104,7 @@ while True:
 
 ## Memory Map
 
-Putaco uses an 8-bit wide address space, split into 4 different memory banks:
+Puntaco uses an 8-bit wide address space, split into 4 different memory banks:
 
 | Begin | End | Size | Description                 |
 | ----- | --- | ---- | --------------------------- |
@@ -113,7 +113,7 @@ Putaco uses an 8-bit wide address space, split into 4 different memory banks:
 | 128   | 191 | 64   | Flexible memory bank 0.     |
 | 192   | 255 | 64   | Flexible memory bank 1.     |
 
-The putaco exposes a total of 16 kB of RAM to the programmer. This RAM is organized in memory pages of 64 bytes each.
+The puntaco exposes a total of 16 kB of RAM to the programmer. This RAM is organized in memory pages of 64 bytes each.
 
 ### Memory Mapped I/O Registers
 
